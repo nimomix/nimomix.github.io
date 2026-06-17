@@ -202,6 +202,7 @@ a { color: var(--accent); text-decoration: none; }
 .status-live { background: rgba(52,199,89,0.10); color: #1f8a3b; }
 .status-soon { background: rgba(255,159,10,0.12); color: #b46500; }
 .status-dev  { background: rgba(212,175,80,0.18); color: #a07a1f; }
+.status-beta { background: rgba(0,87,255,0.12); color: #0047cc; }
 
 /* App visuals */
 .app-visual {
@@ -236,6 +237,15 @@ a { color: var(--accent); text-decoration: none; }
   border-radius: 0;
   box-shadow: none;
   display: block;
+}
+
+/* WisePath — soft blue, screenshot centered with rounded corners */
+.app-visual-wisepath {
+  background: linear-gradient(135deg, #e7eeff 0%, #cdd9ff 100%);
+}
+.app-visual-wisepath img {
+  max-height: 340px;
+  border-radius: 24px;
 }
 
 /* Safeus — soft green, screenshot centered with rounded corners */
