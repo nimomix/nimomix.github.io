@@ -257,6 +257,17 @@ a { color: var(--accent); text-decoration: none; }
   border-radius: 24px;
 }
 
+/* Songoat — the game's own gold, so the dark phone stands out */
+.app-visual-songoat {
+  background: linear-gradient(135deg, #f9cf9f 0%, #f2a65a 100%);
+  padding: 32px;
+}
+.app-visual-songoat img {
+  max-height: 380px;
+  border-radius: 28px;
+  box-shadow: 0 18px 44px -12px rgba(70,35,5,0.45);
+}
+
 /* Bond — cream so dark phone reads against it */
 .app-visual-bond {
   background: linear-gradient(135deg, #f4ebd4 0%, #e8d9b7 100%);
